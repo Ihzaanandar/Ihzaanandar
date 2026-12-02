@@ -1,6 +1,6 @@
 <!-- Hero Wave Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0284c7&height=180&section=header&text=Ihza%20Ananda%20Rachman&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Data%20Engineer%20%E2%80%A2%20Data%20Analyst%20%E2%80%A2%20ML%20%26%20Automation&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0284c7&height=180&section=header&text=Ihza%20Ananda%20Rachman&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Data%20Engineer%20%7C%20Data%20Analyst%20%7C%20Machine%20Learning&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
 </p>
 
 <!-- Typing Subtitle -->
